@@ -1,0 +1,226 @@
+{
+  "heading": "Digraphs",
+  "topics": [
+    {
+      "heading": "Digraphs",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which of these words has a consonant digraph?",
+    "options": [
+      {"text": "shine", "sound": "./assests/sounds/shine.mp3"},
+      {"text": "nest", "sound": "./assests/sounds/nest.mp3"},
+      {"text": "kite", "sound": "./assests/sounds/kite.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "What vowel digraph is in 'leaf'?",
+    "questionSound": "./assests/sounds/leaf.mp3",
+    "options": [
+      {"text": "ea", "sound": "./assests/sounds/ea.mp3"},
+      {"text": "l", "sound": "./assests/sounds/l.mp3"},
+      {"text": "f", "sound": "./assests/sounds/f.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Which word contains a vowel digraph?",
+    "options": [
+      {"text": "lamp", "sound": "./assests/sounds/lamp.mp3"},
+      {"text": "rock", "sound": "./assests/sounds/rock.mp3"},
+      {"text": "sheep", "sound": "./assests/sounds/sheep.mp3"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Identify the consonant digraph in 'white'",
+    "questionSound": "./assests/sounds/white.mp3",
+    "options": [
+      {"text": "wh", "sound": "./assests/sounds/wh.mp3"},
+      {"text": "it", "sound": "./assests/sounds/it.mp3"},
+      {"text": "te", "sound": "./assests/sounds/te.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "What vowel digraph is in 'fruit'?",
+    "questionSound": "./assests/sounds/fruit.mp3",
+    "options": [
+      {"text": "fr", "sound": "./assests/sounds/fr.mp3"},
+      {"text": "ui", "sound": "./assests/sounds/ui.mp3"},
+      {"text": "it", "sound": "./assests/sounds/it.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Which word has a consonant digraph?",
+    "options": [
+      {"text": "apple", "sound": "./assests/sounds/apple.mp3"},
+      {"text": "shadow", "sound": "./assests/sounds/shadow.mp3"},
+      {"text": "ocean", "sound": "./assests/sounds/ocean.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Identify the vowel digraph in 'green'",
+    "questionSound": "./assests/sounds/green.mp3",
+    "options": [
+      {"text": "ee", "sound": "./assests/sounds/ee.mp3"},
+      {"text": "g", "sound": "./assests/sounds/g.mp3"},
+      {"text": "n", "sound": "./assests/sounds/n.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Which consonant digraph is in 'whale'?",
+    "questionSound": "./assests/sounds/whale.mp3",
+    "options": [
+      {"text": "wh", "sound": "./assests/sounds/wh.mp3"},
+      {"text": "al", "sound": "./assests/sounds/al.mp3"},
+      {"text": "le", "sound": "./assests/sounds/le.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "What vowel digraph is in 'bread'?",
+    "questionSound": "./assests/sounds/bread.mp3",
+    "options": [
+      {"text": "br", "sound": "./assests/sounds/br.mp3"},
+      {"text": "ea", "sound": "./assests/sounds/ea.mp3"},
+      {"text": "d", "sound": "./assests/sounds/d.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "What consonant digraph is in 'knock'?",
+    "questionSound": "./assests/sounds/knock.mp3",
+    "options": [
+      {"text": "kn", "sound": "./assests/sounds/kn.mp3"},
+      {"text": "ck", "sound": "./assests/sounds/ck.mp3"},
+      {"text": "oc", "sound": "./assests/sounds/oc.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Identify the vowel digraph in 'train'",
+    "questionSound": "./assests/sounds/train.mp3",
+    "options": [
+      {"text": "ai", "sound": "./assests/sounds/ai.mp3"},
+      {"text": "tr", "sound": "./assests/sounds/tr.mp3"},
+      {"text": "n", "sound": "./assests/sounds/n.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Which word has a vowel digraph?",
+    "options": [
+      {"text": "rain", "sound": "./assests/sounds/rain.mp3"},
+      {"text": "dog", "sound": "./assests/sounds/dog.mp3"},
+      {"text": "lamp", "sound": "./assests/sounds/lamp.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "What is the consonant digraph in 'photo'?",
+    "questionSound": "./assests/sounds/photo.mp3",
+    "options": [
+      {"text": "t", "sound": "./assests/sounds/t.mp3"},
+      {"text": "ph", "sound": "./assests/sounds/ph.mp3"},
+      {"text": "ot", "sound": "./assests/sounds/ot.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Identify the vowel digraph in 'road'",
+    "questionSound": "./assests/sounds/road.mp3",
+    "options": [
+      {"text": "oa", "sound": "./assests/sounds/oa.mp3"},
+      {"text": "r", "sound": "./assests/sounds/r.mp3"},
+      {"text": "d", "sound": "./assests/sounds/d.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Which consonant digraph is in 'chess'?",
+    "questionSound": "./assests/sounds/chess.mp3",
+    "options": [
+      {"text": "e", "sound": "./assests/sounds/e.mp3"},
+      {"text": "ch", "sound": "./assests/sounds/ch.mp3"},
+      {"text": "s", "sound": "./assests/sounds/s.mp3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Which word has a vowel digraph?",
+    "options": [
+      {"text": "moon", "sound": "./assests/sounds/moon.mp3"},
+      {"text": "stamp", "sound": "./assests/sounds/stamp.mp3"},
+      {"text": "brush", "sound": "./assests/sounds/brush.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Which word contains a vowel digraph?",
+    "options": [
+      {"text": "beach", "sound": "./assests/sounds/beach.mp3"},
+      {"text": "rock", "sound": "./assests/sounds/rock.mp3"},
+      {"text": "lamp", "sound": "./assests/sounds/lamp.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "What consonant digraph is in 'thick'?",
+    "questionSound": "./assests/sounds/thick.mp3",
+    "options": [
+      {"text": "th", "sound": "./assests/sounds/th.mp3"},
+      {"text": "ic", "sound": "./assests/sounds/ic.mp3"},
+      {"text": "k", "sound": "./assests/sounds/k.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Which word contains a vowel digraph?",
+    "options": [
+      {"text": "goal", "sound": "./assests/sounds/goal.mp3"},
+      {"text": "crab", "sound": "./assests/sounds/crab.mp3"},
+      {"text": "drum", "sound": "./assests/sounds/drum.mp3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "What consonant digraph is in 'shine'?",
+    "questionSound": "./assests/sounds/shine.mp3",
+    "options": [
+      {"text": "i", "sound": "./assests/sounds/i.mp3"},
+      {"text": "sh", "sound": "./assests/sounds/sh.mp3"},
+      {"text": "n", "sound": "./assests/sounds/n.mp3"}
+    ],
+    "answer": 1
+  }
+]
+
+
+      
+    }
+  ]
+}
